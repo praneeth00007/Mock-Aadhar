@@ -12,7 +12,7 @@ import {
 } from "lucide-react";
 import "./index.css";
 
-const API_URL = "http://localhost:5000/api";
+const API_URL = "https://mock-aadhar.onrender.com/api";
 
 function AadhaarCard({ data, onCopy, copied }) {
   const formatDate = (d) =>
